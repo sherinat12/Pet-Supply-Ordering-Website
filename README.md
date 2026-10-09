@@ -7,7 +7,7 @@ A simple and user-friendly **Pet Supply Ordering Website** developed to help cus
 * 🐶 Attractive home page
 * 🐱 Pet supply products
 * 🛒 Add products to cart
-* 💰 Product price display
+* 💰 Product price display 
 * 🔍 Easy product browsing
 * 📱 Responsive design
 * 📦 Simple ordering interface
